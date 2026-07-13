@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Karl Heinz Website</title>
+
+<style>
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* Navigation */
+
+nav{
+    background:#333;
+    padding:20px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+nav a:hover{
+    color:#ffcc00;
+}
+
+/* Banner */
+
+.banner{
+    width:90%;
+    max-width:1000px;
+    height:500px;
+    margin:20px auto;
+    background-image:url("https://thumb.viva.id/intipseleb/665x374/2023/01/11/63be8d483a5bf-joshua-garcia.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:55px;
+    font-weight:bold;
+    text-shadow:2px 2px 5px black;
+    border-radius:10px;
+}
+
+.content{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+    padding:30px;
+    background:rgba(95,92,68,0.85);
+    color:white;
+    border-radius:10px;
+    text-align:center;
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    margin:10px;
+    border-radius:10px;
+    border:3px solid white;
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.content a{
+    color:#ffcc00;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.content a:hover{
+    text-decoration:underline;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+.page{
+    display:none;
+}
+
+.active{
+    display:block;
+}
+</style>
+
+</head>
+
+<body>
+
+
+
+<nav>
+    <a onclick="showPage('home')">HOME</a>
+    <a onclick="showPage('picture')">KARL ALBUM</a>
+    <a onclick="showPage('about')">ABOUT ME</a>
+    <a onclick="showPage('social')">SOCIAL ACCOUNTS</a>
+    <a onclick="showPage('contact')">CONTACT</a>
+</nav>
+
+
+
+<div id="home" class="page active">
+
+    <div class="banner">
+        Welcome to My Website
+    </div>
+
+    <div class="content">
+
+        <h1>MY LIFE</h1>
+
+        <p>
+            My name is <b>Karl Heinz P. Llamedo</b>, and I am 19 years old.
+            I am a simple person with big dreams for my future.
+            I want to become successful someday and build a better life for myself and my family.
+        </p>
+
+        <p>
+            I believe that hard work, patience, and determination will help me achieve my goals.
+            Every day I continue learning new things, improving my skills, and becoming a better person.
+            I know that success does not come easily, but I will never stop chasing my dreams.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<div id="picture" class="page">
+
+    <div class="content">
+
+        <h1>MY PHOTO ALBUM</h1>
+
+        <div class="gallery">
+
+            
+            <img src="c:\Users\COMPLAB1-PC16\Desktop\jewmert\jasper\karl1.jpg" alt="Karl Picture 1">
+
+            <img src="c:\Users\COMPLAB1-PC16\Desktop\jewmert\jasper\karl2.webp" alt="Karl Picture 2">
+
+            <img src="c:\Users\COMPLAB1-PC16\Desktop\jewmert\jasper\karl3.webp" alt="Karl Picture 3">
+
+            <img src="c:\Users\COMPLAB1-PC16\Desktop\jewmert\jasper\karl.jpg" alt="Karl Picture 4">
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="about" class="page">
+
+    <div class="content">
+
+        <h1>ABOUT ME</h1>
+
+        <p>
+            Hello! I'm Karl Heinz P. Llamedo.
+        </p>
+
+        <p>
+            I enjoy spending time with my family, listening to music,
+            watching movies, and learning programming.
+        </p>
+
+        <p>
+            Programming inspires me because it allows me to create websites,
+            solve problems, and improve my creativity.
+        </p>
+
+        <p>
+            One of my biggest dreams is to become successful,
+            help my family, and have a stable career in the future.
+        </p>
+
+        <p>
+            I believe that with faith, hard work, and dedication,
+            everything is possible.
+        </p>
+
+    </div>
+
+</div>
+
+
+<div id="social" class="page">
+
+    <div class="content">
+
+        <h1>MY SOCIAL ACCOUNTS</h1>
+
+        <p>
+            <a href="https://www.instagram.com/zh2need" target="_blank">
+                Instagram
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.facebook.com/share/1Lo21gXBtP/">
+                Facebook
+            </a>
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<div id="contact" class="page">
+
+    <div class="content">
+
+        <h1>CONTACT ME</h1>
+
+        <p><b>Name:</b> Karl Heinz P. Llamedo</p>
+
+        <p><b>Email:</b> llamedo.karlheinz@llcc.edu.ph</p>
+
+        <p><b>Phone:</b> +63 926 202 957</p>
+
+        <p><b>Address:</b> Lapu-Lapu City, Philippines</p>
+
+        <p>
+            Thank you for visiting my website.
+            Feel free to contact me through my social media accounts.
+            I appreciate your visit!
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<footer>
+    © 2026 Karl Heinz P. Llamedo | My Personal Website
+</footer>
+
+<script>
+function showPage(page){
+
+    let pages = document.querySelectorAll(".page");
+
+    pages.forEach(function(item){
+        item.classList.remove("active");
+    });
+
+    document.getElementById(page).classList.add("active");
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+</script>
+
+</body>
+</html>
